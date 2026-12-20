@@ -29,9 +29,8 @@
   /* ---------- Reveal on scroll + counters ---------- */
   const countUp = el => {
     const to = parseFloat(el.dataset.to), dec = +el.dataset.dec || 0, t0 = performance.now(), dur = 1600;
-    const step = t => { const k = Math.min((t - t0) / dur, 1), v = to * (1 - Math.pow(1 - k, 3));
-      el.textContent = v.toFixed(dec); if (k < 1) requestAnimationFrame(step); else el.textContent = to.toFixed(dec); };
-    requestAnimationFrame(step);
+    const iv = setInterval(() => { const k = Math.min((performance.now() - t0) / dur, 1), v = to * (1 - Math.pow(1 - k, 3));
+      el.textContent = v.toFixed(dec); if (k >= 1) { clearInterval(iv); el.textContent = to.toFixed(dec); } }, 30);
   };
   let pending = $$('.reveal, .masonry figure, .card, #steps');
   function reveal() {
