@@ -84,7 +84,7 @@
         b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .22}px, ${(e.clientY - r.top - r.height / 2) * .3}px)`; });
       b.addEventListener('pointerleave', () => { b.style.transform = ''; });
     });
-    $$('.card, .ccard, .stats div').forEach(c => {
+    $$('.card, .ccard, .why-tile').forEach(c => {
       c.addEventListener('pointermove', e => { const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
         c.style.transform = `perspective(900px) rotateY(${x * 7}deg) rotateX(${-y * 7}deg) translateY(-6px)`; });
       c.addEventListener('pointerleave', () => { c.style.transform = ''; });
@@ -150,6 +150,56 @@
   lb.addEventListener('click', e => { if (e.target === lb) close(); });
   lb.addEventListener('close', () => lbVid.pause());
   lb.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+
+  /* ---------- Product cards: WhatsApp price link ---------- */
+  $$('.card').forEach(c => {
+    const name = $('h3', c).textContent, a = $('.card-wa', c);
+    a.href = `https://wa.me/${WA}?text=${encodeURIComponent(`Hi SP Wallpapers, please share the price for ${name}.`)}`;
+    a.setAttribute('aria-label', `Ask price for ${name} on WhatsApp`);
+  });
+
+  /* ---------- Before / after slider ---------- */
+  const ba = $('#ba'), baR = $('#baRange');
+  if (ba) {
+    const set = v => ba.style.setProperty('--pos', v + '%');
+    baR.addEventListener('input', () => set(baR.value));
+    let hinted = false;
+    const hint = () => { if (hinted || reduce) return; const r = ba.getBoundingClientRect();
+      if (r.top < innerHeight * .7 && r.bottom > 0) { hinted = true; let t = 0;
+        const iv = setInterval(() => { t += .05; const v = 50 + Math.sin(t * Math.PI) * 25; set(v); baR.value = v;
+          if (t >= 2) { clearInterval(iv); set(50); baR.value = 50; } }, 30); } };
+    addEventListener('scroll', hint, { passive: true }); setTimeout(hint, 800);
+  }
+
+  /* ---------- Reviews carousel ---------- */
+  const track = $('#revTrack'), dotsBox = $('#revDots');
+  if (track) {
+    const slides = $$('blockquote', track);
+    let pos = 0, timer;
+    const per = () => innerWidth <= 1000 ? 1 : 2;
+    const stops = () => slides.length - per() + 1;
+    const go = i => {
+      pos = (i + stops()) % stops();
+      track.style.transform = `translateX(calc(${-pos} * (100% + 1.4rem) / ${per()}))`;
+      slides.forEach((s, k) => s.classList.toggle('on', k >= pos && k < pos + per()));
+      $$('button', dotsBox).forEach((d, k) => { d.classList.toggle('on', k === pos); d.setAttribute('aria-selected', k === pos); });
+    };
+    const restart = () => { clearInterval(timer); if (!reduce) timer = setInterval(() => go(pos + 1), 5000); };
+    const build = () => {
+      dotsBox.innerHTML = '';
+      for (let k = 0; k < stops(); k++) { const b = document.createElement('button'); b.setAttribute('role', 'tab'); b.setAttribute('aria-label', `Review ${k + 1}`);
+        b.onclick = () => { go(k); restart(); }; dotsBox.append(b); }
+      go(Math.min(pos, stops() - 1));
+    };
+    $('#carousel').addEventListener('pointerenter', () => clearInterval(timer));
+    $('#carousel').addEventListener('pointerleave', restart);
+    let sx = null;
+    track.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true });
+    track.addEventListener('touchend', e => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx;
+      if (Math.abs(dx) > 40) { go(pos + (dx < 0 ? 1 : -1)); restart(); } sx = null; });
+    addEventListener('resize', build);
+    build(); restart();
+  }
 
   /* ---------- FAQ: one open at a time ---------- */
   $$('.faq details').forEach(d => d.addEventListener('toggle', () => {

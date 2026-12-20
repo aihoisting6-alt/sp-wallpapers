@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"SP Wallpapers","image":"logo.webp","telephone":["+919666113105","+919966706668"],
 "address":{"@type":"PostalAddress","streetAddress":"H.no 27-16-4, near Veerabrahmam Temple, Rayalam","addressLocality":"Bhimavaram","addressRegion":"Andhra Pradesh","postalCode":"534208","addressCountry":"IN"},
@@ -149,19 +149,22 @@
     </div>
   </div>
 
-  <!-- ABOUT + numbers -->
+  <!-- COUNTERS STRIP -->
+  <section class="counters" aria-label="SP Wallpapers in numbers">
+    <div class="counter reveal"><span class="counter-ic"><svg class="ic"><use href="#i-star"/></svg></span><b><span class="count" data-to="4.9" data-dec="1">0</span></b><small>Google rating</small></div>
+    <div class="counter reveal"><span class="counter-ic"><svg class="ic"><use href="#i-users"/></svg></span><b><span class="count" data-to="51">0</span>+</b><small>Happy reviews</small></div>
+    <div class="counter reveal"><span class="counter-ic"><svg class="ic"><use href="#i-heart"/></svg></span><b><span class="count" data-to="22">0</span>K</b><small>Likes on one reel</small></div>
+    <div class="counter reveal"><span class="counter-ic"><svg class="ic"><use href="#i-clock"/></svg></span><b>1–3</b><small>Days to install</small></div>
+  </section>
+
+  <!-- ABOUT -->
   <section class="about" id="about">
     <div class="about-text reveal">
       <h2>Where design meets elegance</h2>
       <p>SP Wallpapers is a one-stop shop for wall and interior décor in Bhimavaram, Hyderabad and Bangalore. We transform homes, pooja rooms, offices, showrooms and shops with customised 3D wallpapers, designer rolls, PVC wall panels, mosaic tiles, artificial grass, window blinds and premium clothing hangers.</p>
       <p>Every job starts with a visit to your space and ends with our own team fitting it cleanly, on the day we promised.</p>
     </div>
-    <dl class="stats">
-      <div class="reveal"><svg class="ic stat-ic"><use href="#i-star"/></svg><dt><span class="count" data-to="4.9" data-dec="1">0</span></dt><dd>Google rating</dd></div>
-      <div class="reveal"><svg class="ic stat-ic"><use href="#i-users"/></svg><dt><span class="count" data-to="51">0</span>+</dt><dd>Happy reviews</dd></div>
-      <div class="reveal"><svg class="ic stat-ic"><use href="#i-heart"/></svg><dt><span class="count" data-to="22">0</span>K</dt><dd>Likes on one Krishna reel</dd></div>
-      <div class="reveal"><svg class="ic stat-ic"><use href="#i-clock"/></svg><dt>1–3</dt><dd>Days to install most walls</dd></div>
-    </dl>
+    <figure class="about-photo reveal"><img src="4.jpg" alt="3D relief swans in lotus mural by SP Wallpapers" loading="lazy"><figcaption><svg class="ic"><use href="#i-star"/></svg>Rated 4.9 on Google</figcaption></figure>
   </section>
 
   <!-- GALLERY -->
@@ -209,6 +212,27 @@
     </div>
   </section>
 
+  <!-- BEFORE / AFTER -->
+  <section class="ba" id="before-after">
+    <div class="ba-copy reveal">
+      <h2>See the difference</h2>
+      <p>Drag the gold handle to turn a plain wall into one of our lotus murals. This is the kind of change we make in 1 to 3 days.</p>
+      <ul class="ba-list">
+        <li><svg class="ic"><use href="#i-ruler"/></svg>Printed to your exact wall size</li>
+        <li><svg class="ic"><use href="#i-shield"/></svg>Clean, seamless fitting</li>
+        <li><svg class="ic"><use href="#i-sparkle"/></svg>No paint smell, no mess</li>
+      </ul>
+      <a href="https://wa.me/919666113105?text=Hi%20SP%20Wallpapers%2C%20I%20want%20to%20transform%20my%20wall.%20Here%20is%20a%20photo." class="btn btn-gold magnetic" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>Send us your wall photo</a>
+    </div>
+    <div class="ba-frame reveal" id="ba" style="--pos:50%">
+      <img src="ig-bedroom.jpg" alt="Bedroom with giant lotus wallpaper" class="ba-after">
+      <div class="ba-before" aria-hidden="true"><img src="ig-bedroom.jpg" alt=""></div>
+      <span class="ba-tag ba-tag-l">Plain wall</span><span class="ba-tag ba-tag-r">With SP wallpaper</span>
+      <span class="ba-handle" aria-hidden="true"><svg class="ic"><use href="#i-left"/></svg><svg class="ic"><use href="#i-right"/></svg></span>
+      <input type="range" min="0" max="100" value="50" class="ba-range" id="baRange" aria-label="Compare plain wall and wallpapered wall">
+    </div>
+  </section>
+
   <!-- INSTAGRAM REELS -->
   <section class="reels" id="reels">
     <div class="section-head reveal">
@@ -242,13 +266,13 @@
         <p>Everything for your walls, windows and floors, from one team.</p>
       </div>
       <div class="col-row" id="colTrack">
-        <article class="card"><div class="card-img"><img src="4.jpg" alt="" loading="lazy"><span class="card-ic"><svg class="ic"><use href="#i-cube"/></svg></span></div><div class="card-body"><h3>3D customised wallpapers</h3><p>Your photo, deity or idea, printed to the exact size of your wall.</p></div></article>
-        <article class="card"><div class="card-img"><img src="13.jpg" alt="" loading="lazy"><span class="card-ic"><svg class="ic"><use href="#i-roll"/></svg></span></div><div class="card-body"><h3>Designer wallpapers</h3><p>Textured and fabric-finish rolls for bedrooms, living rooms and offices.</p></div></article>
-        <article class="card"><div class="card-img"><img src="2.jpg" alt="" loading="lazy"><span class="card-ic"><svg class="ic"><use href="#i-panel"/></svg></span></div><div class="card-body"><h3>PVC wall panels</h3><p>Fluted and wood-look panels that are water-resistant and easy to clean.</p></div></article>
-        <article class="card"><div class="card-img"><img src="ig-floormat.jpg" alt="" loading="lazy"><span class="card-ic"><svg class="ic"><use href="#i-mosaic"/></svg></span></div><div class="card-body"><h3>Mosaic tiles & floor mats</h3><p>Feature walls and floors for bathrooms, kitchens and pooja rooms.</p></div></article>
-        <article class="card"><div class="card-img"><img src="12.jpg" alt="" loading="lazy"><span class="card-ic"><svg class="ic"><use href="#i-grass"/></svg></span></div><div class="card-body"><h3>Artificial grass</h3><p>Green balconies, terraces and gardens with no watering or mowing.</p></div></article>
-        <article class="card"><div class="card-img"><img src="ig-blinds.jpg" alt="" loading="lazy"><span class="card-ic"><svg class="ic"><use href="#i-blinds"/></svg></span></div><div class="card-body"><h3>Window blinds & curtains</h3><p>Roller, zebra, Roman and printed blinds, plus curtains to match.</p></div></article>
-        <article class="card"><div class="card-img"><img src="ig-elevate.jpg" alt="" loading="lazy"><span class="card-ic"><svg class="ic"><use href="#i-hanger"/></svg></span></div><div class="card-body"><h3>Clothing hangers</h3><p>Premium hangers for homes, boutiques and retail stores.</p></div></article>
+        <article class="card card-wide"><div class="card-img"><img src="4.jpg" alt="3D customised wallpapers" loading="lazy"></div><div class="card-body"><div class="card-title"><span class="card-ic"><svg class="ic"><use href="#i-cube"/></svg></span><h3>3D customised wallpapers</h3></div><p>Your photo, deity or idea, printed to the exact size of your wall.</p><a class="card-wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>Ask price on WhatsApp</a></div></article>
+        <article class="card"><div class="card-img"><img src="13.jpg" alt="Designer wallpapers" loading="lazy"></div><div class="card-body"><div class="card-title"><span class="card-ic"><svg class="ic"><use href="#i-roll"/></svg></span><h3>Designer wallpapers</h3></div><p>Textured and fabric-finish rolls for bedrooms, living rooms and offices.</p><a class="card-wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>Ask price on WhatsApp</a></div></article>
+        <article class="card"><div class="card-img"><img src="2.jpg" alt="PVC wall panels" loading="lazy"></div><div class="card-body"><div class="card-title"><span class="card-ic"><svg class="ic"><use href="#i-panel"/></svg></span><h3>PVC wall panels</h3></div><p>Fluted and wood-look panels that are water-resistant and easy to clean.</p><a class="card-wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>Ask price on WhatsApp</a></div></article>
+        <article class="card"><div class="card-img"><img src="ig-floormat.jpg" alt="Mosaic tiles & floor mats" loading="lazy"></div><div class="card-body"><div class="card-title"><span class="card-ic"><svg class="ic"><use href="#i-mosaic"/></svg></span><h3>Mosaic tiles & floor mats</h3></div><p>Feature walls and floors for bathrooms, kitchens and pooja rooms.</p><a class="card-wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>Ask price on WhatsApp</a></div></article>
+        <article class="card"><div class="card-img"><img src="12.jpg" alt="Artificial grass" loading="lazy"></div><div class="card-body"><div class="card-title"><span class="card-ic"><svg class="ic"><use href="#i-grass"/></svg></span><h3>Artificial grass</h3></div><p>Green balconies, terraces and gardens with no watering or mowing.</p><a class="card-wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>Ask price on WhatsApp</a></div></article>
+        <article class="card"><div class="card-img"><img src="ig-blinds.jpg" alt="Window blinds & curtains" loading="lazy"></div><div class="card-body"><div class="card-title"><span class="card-ic"><svg class="ic"><use href="#i-blinds"/></svg></span><h3>Window blinds & curtains</h3></div><p>Roller, zebra, Roman and printed blinds, plus curtains to match.</p><a class="card-wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>Ask price on WhatsApp</a></div></article>
+        <article class="card"><div class="card-img"><img src="ig-elevate.jpg" alt="Clothing hangers" loading="lazy"></div><div class="card-body"><div class="card-title"><span class="card-ic"><svg class="ic"><use href="#i-hanger"/></svg></span><h3>Clothing hangers</h3></div><p>Premium hangers for homes, boutiques and retail stores.</p><a class="card-wa" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>Ask price on WhatsApp</a></div></article>
       </div>
     </div>
   </section>
@@ -264,17 +288,31 @@
     </ol>
   </section>
 
+  <!-- WHY US -->
+  <section class="why" id="why">
+    <div class="section-head reveal"><h2>Why families choose us</h2><p>Simple promises we keep on every job.</p></div>
+    <div class="why-grid">
+      <div class="why-tile reveal"><span class="why-ic"><svg class="ic"><use href="#i-home"/></svg></span><h3>Free site visit</h3><p>We come, measure and show samples at no cost.</p></div>
+      <div class="why-tile reveal"><span class="why-ic"><svg class="ic"><use href="#i-ruler"/></svg></span><h3>Custom size printing</h3><p>Every mural is printed for your wall, not a stock size.</p></div>
+      <div class="why-tile reveal"><span class="why-ic"><svg class="ic"><use href="#i-users"/></svg></span><h3>Our own install team</h3><p>Trained fitters, no outside labour.</p></div>
+      <div class="why-tile reveal"><span class="why-ic"><svg class="ic"><use href="#i-eye"/></svg></span><h3>Design preview</h3><p>See it on your wall before anything is printed.</p></div>
+      <div class="why-tile reveal"><span class="why-ic"><svg class="ic"><use href="#i-clock"/></svg></span><h3>Done in 1–3 days</h3><p>Most walls are finished within three days.</p></div>
+      <div class="why-tile reveal"><span class="why-ic"><svg class="ic"><use href="#i-pin"/></svg></span><h3>3 cities</h3><p>Bhimavaram, Hyderabad and Bangalore.</p></div>
+    </div>
+  </section>
+
   <!-- REVIEWS -->
   <section class="reviews" id="reviews">
     <div class="section-head reveal">
       <h2>Loved by our customers</h2>
       <p class="rating-line"><span class="stars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span> 4.9 from 51 Google reviews</p>
     </div>
-    <div class="reviews-list">
-      <blockquote class="reveal"><svg class="ic q-ic"><use href="#i-quote"/></svg><p>“I'm extremely happy with the wallpapers and window blinds installed in our home.”</p><cite><span class="avatar">C</span>Chaitanya Raju</cite></blockquote>
-      <blockquote class="reveal"><svg class="ic q-ic"><use href="#i-quote"/></svg><p>“Absolutely mesmerizing wall poster with vibrant colors and stunning 3D floral detailing.”</p><cite><span class="avatar">P</span>Pradeep Kumar, Local Guide</cite></blockquote>
-      <blockquote class="reveal"><svg class="ic q-ic"><use href="#i-quote"/></svg><p>“The team maintained cleanliness during work, ensured proper alignment of patterns, and completed the job within the agreed timeline.”</p><cite><span class="avatar">P</span>Prasad Bojja</cite></blockquote>
-    </div>
+    <div class="carousel" id="carousel"><div class="reviews-list" id="revTrack">
+      <blockquote><svg class="ic q-ic"><use href="#i-quote"/></svg><span class="stars rstars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span><p>“I'm extremely happy with the wallpapers and window blinds installed in our home.”</p><cite><span class="avatar">C</span>Chaitanya Raju</cite></blockquote>
+      <blockquote><svg class="ic q-ic"><use href="#i-quote"/></svg><span class="stars rstars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span><p>“Absolutely mesmerizing wall poster with vibrant colors and stunning 3D floral detailing.”</p><cite><span class="avatar">P</span>Pradeep Kumar, Local Guide</cite></blockquote>
+      <blockquote><svg class="ic q-ic"><use href="#i-quote"/></svg><span class="stars rstars"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span><p>“The team maintained cleanliness during work, ensured proper alignment of patterns, and completed the job within the agreed timeline.”</p><cite><span class="avatar">P</span>Prasad Bojja</cite></blockquote>
+    </div></div>
+    <div class="dots" id="revDots" role="tablist" aria-label="Choose review"></div>
     <div class="center"><a class="btn btn-ghost magnetic" href="https://maps.app.goo.gl/DoYfaamPVRCbxqm9A" target="_blank" rel="noopener"><svg class="ic"><use href="#i-star"/></svg>Read all reviews on Google</a></div>
   </section>
 
@@ -385,6 +423,6 @@
   <a class="btn btn-gold lb-cta" id="lbCta" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>I want this design</a>
 </dialog>
 
-<script src="script.js?v=6"></script>
+<script src="script.js?v=7"></script>
 </body>
 </html>
