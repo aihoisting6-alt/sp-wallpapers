@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sp-wallpapers.vercel.app/sitemap.xml

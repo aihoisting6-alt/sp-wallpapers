@@ -119,11 +119,11 @@
   /* ---------- Lightbox for photos and reels ---------- */
   const lb = $('#lightbox'), lbImg = $('#lbImg'), lbVid = $('#lbVid'), lbCap = $('#lbCap'), lbCta = $('#lbCta');
   let list = [], idx = 0;
-  const setCta = cap => { lbCta.href = `https://wa.me/${WA}?text=${encodeURIComponent(`Hi SP Wallpapers, I liked the "${cap}" design on your website. Please share a quote for my wall.`)}`; };
+  const setCta = (cap, url) => { lbCta.href = `https://wa.me/${WA}?text=${encodeURIComponent(`Hi SP Wallpapers, I liked the "${cap}" design on your website. Please share a quote for my wall.\nDesign: ${new URL(url, location.href).href}`)}`; };
   const show = i => {
     idx = (i + list.length) % list.length;
     const it = list[idx];
-    lbCap.textContent = it.cap; setCta(it.cap);
+    lbCap.textContent = it.cap; setCta(it.cap, it.video ? it.poster : it.src);
     if (it.video) { lbImg.hidden = true; lbVid.hidden = false; lbVid.src = it.video; lbVid.poster = it.poster; lbVid.muted = false; lbVid.play().catch(() => {}); }
     else { lbVid.pause(); lbVid.removeAttribute('src'); lbVid.hidden = true; lbImg.hidden = false; lbImg.src = it.src; lbImg.alt = it.alt; lbImg.style.animation = 'none'; lbImg.offsetHeight; lbImg.style.animation = ''; }
   };
@@ -152,8 +152,8 @@
 
   /* ---------- Product cards: WhatsApp price link ---------- */
   $$('.card').forEach(c => {
-    const name = $('h3', c).textContent, a = $('.card-wa', c);
-    a.href = `https://wa.me/${WA}?text=${encodeURIComponent(`Hi SP Wallpapers, please share the price for ${name}.`)}`;
+    const name = $('h3', c).textContent, a = $('.card-wa', c), img = $('img', c).src;
+    a.href = `https://wa.me/${WA}?text=${encodeURIComponent(`Hi SP Wallpapers, please share the price for ${name}.\nDesign I liked: ${img}`)}`;
     a.setAttribute('aria-label', `Ask price for ${name} on WhatsApp`);
   });
 

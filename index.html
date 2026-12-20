@@ -8,14 +8,19 @@
 <meta name="theme-color" content="#140D08">
 <meta property="og:title" content="SP Wallpapers | Wall decor & interiors">
 <meta property="og:description" content="Rated 4.9 on Google. Custom 3D wallpapers and murals, installed by our own team.">
-<meta property="og:image" content="logo.webp">
-<link rel="icon" href="logo.webp">
+<meta property="og:image" content="https://sp-wallpapers.vercel.app/logo.png">
+<meta property="og:url" content="https://sp-wallpapers.vercel.app/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://sp-wallpapers.vercel.app/">
+<link rel="icon" href="logo.webp" type="image/webp">
+<link rel="apple-touch-icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"SP Wallpapers","image":"logo.webp","telephone":["+919666113105","+919966706668"],
+{"@context":"https://schema.org","@type":"HomeAndConstructionBusiness","name":"SP Wallpapers","image":"https://sp-wallpapers.vercel.app/logo.png","url":"https://sp-wallpapers.vercel.app/","telephone":["+919666113105","+919966706668"],
 "address":{"@type":"PostalAddress","streetAddress":"H.no 27-16-4, near Veerabrahmam Temple, Rayalam","addressLocality":"Bhimavaram","addressRegion":"Andhra Pradesh","postalCode":"534208","addressCountry":"IN"},
 "geo":{"@type":"GeoCoordinates","latitude":16.5354926,"longitude":81.5100348},"sameAs":["https://www.instagram.com/spwallpapers_/"],
 "openingHours":"Mo-Su 10:00-21:00","aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"51"}}
@@ -332,8 +337,8 @@
     </div>
     <form class="enquiry reveal" id="enquiry" novalidate>
       <h3><svg class="ic"><use href="#i-send"/></svg>Request your free quote</h3>
-      <label>Your name<input name="name" required autocomplete="name" placeholder="Full name"></label>
-      <label>Phone number<input name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="10-digit mobile number"></label>
+      <label>Your name<input name="name" required maxlength="60" autocomplete="name" placeholder="Full name"></label>
+      <label>Phone number<input name="phone" type="tel" required maxlength="15" pattern="[0-9+ ]{10,15}" autocomplete="tel" inputmode="tel" placeholder="10-digit mobile number"></label>
       <div class="row">
         <label>City
           <select name="city"><option>Bhimavaram</option><option>Hyderabad</option><option>Bangalore</option><option>Other</option></select>
@@ -342,7 +347,7 @@
           <select name="need"><option>3D wallpaper / mural</option><option>Designer wallpaper</option><option>PVC wall panels</option><option>Mosaic tiles</option><option>Artificial grass</option><option>Blinds / curtains</option><option>Clothing hangers</option></select>
         </label>
       </div>
-      <label>Wall size or idea (optional)<textarea name="msg" rows="3" placeholder="For example: 10 × 9 ft bedroom wall, want a lotus design"></textarea></label>
+      <label>Wall size or idea (optional)<textarea name="msg" rows="3" maxlength="400" placeholder="For example: 10 × 9 ft bedroom wall, want a lotus design"></textarea></label>
       <button type="submit" class="btn btn-gold magnetic"><svg class="ic"><use href="#i-whatsapp"/></svg>Get my free quote on WhatsApp</button>
       <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
     </form>
@@ -400,7 +405,7 @@
     <a href="tel:+919966706668"><svg class="ic"><use href="#i-phone"/></svg>+91 99667 06668</a>
     <a href="https://www.instagram.com/spwallpapers_/" target="_blank" rel="noopener"><svg class="ic"><use href="#i-instagram"/></svg>@spwallpapers_</a>
   </div>
-  <p class="copy">© <span id="yr"></span> SP Wallpapers</p>
+  <p class="copy">© <span id="yr"></span> SP Wallpapers<br><span class="credit">Designed by Lathif</span></p>
 </footer>
 
 <!-- Floating lead buttons -->
@@ -423,6 +428,6 @@
   <a class="btn btn-gold lb-cta" id="lbCta" target="_blank" rel="noopener"><svg class="ic"><use href="#i-whatsapp"/></svg>I want this design</a>
 </dialog>
 
-<script src="script.js?v=7"></script>
+<script src="script.js?v=8"></script>
 </body>
 </html>

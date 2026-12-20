@@ -461,3 +461,4 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 @media (max-width:900px){.ba{grid-template-columns:1fr}.ba-frame{max-width:440px}}
 @media (max-width:600px){.card-wide{grid-column:auto}.card-wide .card-img{aspect-ratio:4/3;min-height:0}.why-grid{grid-template-columns:1fr}.counter{padding:1.4rem .6rem}.why{padding:4rem var(--pad)}}
 @media (prefers-reduced-motion:reduce){.rstars .ic{opacity:1;transform:none}}
+.credit{color:var(--gold);font-weight:600;letter-spacing:.02em}
